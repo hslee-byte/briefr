@@ -1,0 +1,38 @@
+{
+  "name": "briefr",
+  "version": "0.1.0",
+  "description": "Research-first presentation & report generator for Claude Code",
+  "author": "HS Lee <hs@arkpoint.co>",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "skill",
+    "presentation",
+    "report",
+    "slides",
+    "research",
+    "storytelling",
+    "pptx",
+    "pdf"
+  ],
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "slides-grab": "^1.2.1"
+  },
+  "skills": [
+    "skills/briefr/SKILL.md",
+    "skills/briefr-research/SKILL.md",
+    "skills/briefr-plan/SKILL.md",
+    "skills/briefr-design/SKILL.md",
+    "skills/briefr-export/SKILL.md"
+  ],
+  "agents": [
+    "agents/research-agent.md"
+  ]
+}
